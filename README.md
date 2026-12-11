@@ -40,6 +40,7 @@ pneumonia-xray-gradcam/
 
 | Paso | Descripción breve | Detalle | Estado |
 | :--- | :--- | :--- | :--- |
+<<<<<<< HEAD
 | **Paso 1** | Elegir tema, seleccionar dataset oficial y definir formalmente $T$, $E$ y $P$ (Mitchell, 1997). | [paso_1.md](./Documentacion/paso_1.md) | Terminado |
 | **Paso 2** | Configurar entorno reproducible (3 semillas), descargar datos y crear particiones sin fuga por paciente. | [paso_2.md](./Documentacion/paso_2.md) | Terminado |
 | **Paso 3** | Implementar Línea Base Clásica (Regresión Logística) y MLP, e iniciar la Tabla Maestra de Experimentos. | [paso_3.md](./Documentacion/paso_3.md) | Aún falta |
@@ -49,6 +50,17 @@ pneumonia-xray-gradcam/
 | **Paso 7** | Construir y desplegar en línea la aplicación web interactiva (predicción + umbral + `Grad-CAM` en vivo). | [paso_7.md](./Documentacion/paso_7.md) | Aún falta |
 | **Paso 8** | Redactar el reporte tipo artículo corto (máx. 10 págs., APA 7, declaración IA) y armar presentación de 12 min. | [paso_8.md](./Documentacion/paso_8.md) | Aún falta |
 | **Paso 9** | Evaluar y auditar que todo el proyecto cumpla al 100 % la rúbrica de sustentación y los entregables. | [paso_9.md](./Documentacion/paso_9.md) | Aún falta |
+=======
+| **Paso 1** | Elegir tema, seleccionar dataset oficial y definir formalmente $T$, $E$ y $P$ (Mitchell, 1997). | [paso_1.md](https://github.com/Edy-Serrano/pneumonia-xray-gradcam/blob/main/Documentacion/paso_1.md) | Terminado |
+| **Paso 2** | Configurar entorno reproducible (3 semillas), descargar datos y crear particiones sin fuga por paciente. | [paso_2.md](https://github.com/Edy-Serrano/pneumonia-xray-gradcam/blob/main/Documentacion/paso_2.md) | Aún falta |
+| **Paso 3** | Implementar Línea Base Clásica (Regresión Logística) y MLP, e iniciar la Tabla Maestra de Experimentos. | [paso_3.md](https://github.com/Edy-Serrano/pneumonia-xray-gradcam/blob/main/Documentacion/paso_3.md) | Aún falta |
+| **Paso 4** | Diseñar y entrenar una CNN propia desde cero (*from scratch*) con manejo de desbalance de clases. | [paso_4.md](https://github.com/Edy-Serrano/pneumonia-xray-gradcam/blob/main/Documentacion/paso_4.md) | Aún falta |
+| **Paso 5** | Implementar *Image Augmentation* clínico y *Transfer Learning* con `MobileNetV2`, y exportar el mejor modelo. | [paso_5.md](https://github.com/Edy-Serrano/pneumonia-xray-gradcam/blob/main/Documentacion/paso_5.md) | Aún falta |
+| **Paso 6** | Evaluar umbral de decisión clínico, realizar análisis de errores y generar visualizaciones `Grad-CAM`. | [paso_6.md](https://github.com/Edy-Serrano/pneumonia-xray-gradcam/blob/main/Documentacion/paso_6.md) | Aún falta |
+| **Paso 7** | Construir y desplegar en línea la aplicación web interactiva (predicción + umbral + `Grad-CAM` en vivo). | [paso_7.md](https://github.com/Edy-Serrano/pneumonia-xray-gradcam/blob/main/Documentacion/paso_7.md) | Aún falta |
+| **Paso 8** | Redactar el reporte tipo artículo corto (máx. 10 págs., APA 7, declaración IA) y armar presentación de 12 min. | [paso_8.md](https://github.com/Edy-Serrano/pneumonia-xray-gradcam/blob/main/Documentacion/paso_8.md) | Aún falta |
+| **Paso 9** | Evaluar y auditar que todo el proyecto cumpla al 100 % la rúbrica de sustentación y los entregables. | [paso_9.md](https://github.com/Edy-Serrano/pneumonia-xray-gradcam/blob/main/Documentacion/paso_9.md) | Aún falta |
+>>>>>>> 9bd4008e4d397c28c903c1e89bdc1a043b3d9854
 
 ---
 
