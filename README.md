@@ -29,7 +29,8 @@ pneumonia-xray-gradcam/
 │   ├── evaluation.py                         # Métricas clínicas (Sensibilidad, Especificidad, AUC) y Tabla Maestra
 │   ├── baseline_mlp.py                       # Etapa 2: Regresión Logística y MLP con Early Stopping (3 semillas)
 │   ├── custom_cnn.py                         # Etapa 3: CNN propia diseñada y entrenada desde cero (3 semillas)
-│   └── transfer_mobilenet.py                 # Etapa 4: Augmentation clínico y Transfer Learning con MobileNetV2
+│   ├── transfer_mobilenet.py                 # Etapa 4: Augmentation clínico y Transfer Learning con MobileNetV2
+│   └── gradcam_analysis.py                   # Etapa 5: Calibración de umbral clínico, análisis de errores y Grad-CAM
 ├── outputs/
 │   ├── splits/                               # Manifiesto CSV y auditoría JSON de particiones train/val/test
 │   ├── figures/                              # Figuras EDA, curvas ROC, matrices de confusión y Grad-CAM
@@ -50,7 +51,7 @@ pneumonia-xray-gradcam/
 | **Paso 3** | Implementar Línea Base Clásica (Regresión Logística) y MLP, e iniciar la Tabla Maestra de Experimentos. | [paso_3.md](./Documentacion/paso_3.md) | Terminado |
 | **Paso 4** | Diseñar y entrenar una CNN propia desde cero (*from scratch*) con manejo de desbalance de clases. | [paso_4.md](./Documentacion/paso_4.md) | Terminado |
 | **Paso 5** | Implementar *Image Augmentation* clínico y *Transfer Learning* con `MobileNetV2`, y exportar el mejor modelo. | [paso_5.md](./Documentacion/paso_5.md) | Terminado |
-| **Paso 6** | Evaluar umbral de decisión clínico, realizar análisis de errores y generar visualizaciones `Grad-CAM`. | [paso_6.md](./Documentacion/paso_6.md) | Aún falta |
+| **Paso 6** | Evaluar umbral de decisión clínico, realizar análisis de errores y generar visualizaciones `Grad-CAM`. | [paso_6.md](./Documentacion/paso_6.md) | Terminado |
 | **Paso 7** | Construir y desplegar en línea la aplicación web interactiva (predicción + umbral + `Grad-CAM` en vivo). | [paso_7.md](./Documentacion/paso_7.md) | Aún falta |
 | **Paso 8** | Redactar el reporte tipo artículo corto (máx. 10 págs., APA 7, declaración IA) y armar presentación de 12 min. | [paso_8.md](./Documentacion/paso_8.md) | Aún falta |
 | **Paso 9** | Evaluar y auditar que todo el proyecto cumpla al 100 % la rúbrica de sustentación y los entregables. | [paso_9.md](./Documentacion/paso_9.md) | Aún falta |

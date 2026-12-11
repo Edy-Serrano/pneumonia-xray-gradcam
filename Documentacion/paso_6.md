@@ -1,6 +1,7 @@
 # Paso 6: Umbral de Decisión, Análisis de Errores y Visualización Grad-CAM
 
-**Estado actual:** Aún falta
+**Estado actual:** Terminado  
+**Archivos implementados:** [`notebooks/pneumonia_xray_colab.ipynb`](../notebooks/pneumonia_xray_colab.ipynb) y [`src/gradcam_analysis.py`](../src/gradcam_analysis.py)
 
 ---
 
