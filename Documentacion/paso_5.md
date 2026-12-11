@@ -1,6 +1,7 @@
 # Paso 5: Image Augmentation y Transfer Learning con MobileNetV2
 
-**Estado actual:** Aún falta
+**Estado actual:** Terminado  
+**Archivos implementados:** [`notebooks/pneumonia_xray_colab.ipynb`](../notebooks/pneumonia_xray_colab.ipynb) y [`src/transfer_mobilenet.py`](../src/transfer_mobilenet.py)
 
 ---
 
