@@ -46,6 +46,18 @@ def set_global_seed(seed: int = PRIMARY_SPLIT_SEED) -> None:
         pass
 
 
+def seed_worker(worker_id: int) -> None:
+    """Asegura determinismo en los subprocesos paralelos de PyTorch DataLoader."""
+    try:
+        import torch
+
+        worker_seed = torch.initial_seed() % 2**32
+        np.random.seed(worker_seed)
+        random.seed(worker_seed)
+    except ImportError:
+        pass
+
+
 def find_chest_xray_root(download_path: str | Path) -> Path:
     """
     Localiza el directorio raíz real que contiene directamente 'train', 'val' y 'test',

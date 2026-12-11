@@ -1,6 +1,7 @@
 # Paso 4: Diseño y Entrenamiento de una CNN Propia desde Cero
 
-**Estado actual:** Aún falta
+**Estado actual:** Terminado  
+**Archivos implementados:** [`notebooks/pneumonia_xray_colab.ipynb`](../notebooks/pneumonia_xray_colab.ipynb) y [`src/custom_cnn.py`](../src/custom_cnn.py)
 
 ---
 
