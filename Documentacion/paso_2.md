@@ -1,6 +1,7 @@
 # Paso 2: Preparación del Entorno, Descarga de Datos y Partición sin Fuga
 
-**Estado actual:** Aún falta
+**Estado actual:** Terminado  
+**Archivos implementados:** [`notebooks/pneumonia_xray_colab.ipynb`](../notebooks/pneumonia_xray_colab.ipynb) y [`src/data_utils.py`](../src/data_utils.py)
 
 ---
 

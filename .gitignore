@@ -1,0 +1,29 @@
+# Byte-compiled / cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Datasets crudos pesados (se descargan automáticamente vía kagglehub en Colab)
+data/raw/
+chest_xray/
+**/__MACOSX/
+._*
+*.zip
+*.tar.gz
+
+# Checkpoints intermedios pesados (conservar solo el modelo final exportado si es ligero o vía release/HF)
+outputs/models/*.ckpt
+outputs/models/tmp_*
+
+# Archivos del sistema operativo / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
