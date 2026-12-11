@@ -1,6 +1,7 @@
 # Paso 3: Implementación de Línea Base Clásica y MLP
 
-**Estado actual:** Aún falta
+**Estado actual:** Terminado  
+**Archivos implementados:** [`notebooks/pneumonia_xray_colab.ipynb`](../notebooks/pneumonia_xray_colab.ipynb), [`src/evaluation.py`](../src/evaluation.py) y [`src/baseline_mlp.py`](../src/baseline_mlp.py)
 
 ---
 

@@ -25,7 +25,9 @@ pneumonia-xray-gradcam/
 ├── notebooks/
 │   └── pneumonia_xray_colab.ipynb            # Cuaderno Maestro Reproducible (ejecutable de inicio a fin en Colab)
 ├── src/
-│   └── data_utils.py                         # Módulo reutilizable de semillas, auditoría SHA-256 y partición sin fuga
+│   ├── data_utils.py                         # Semillas, auditoría SHA-256 y partición sin fuga por paciente
+│   ├── evaluation.py                         # Métricas clínicas (Sensibilidad, Especificidad, AUC) y Tabla Maestra
+│   └── baseline_mlp.py                       # Etapa 2: Regresión Logística y MLP con Early Stopping (3 semillas)
 ├── outputs/
 │   ├── splits/                               # Manifiesto CSV y auditoría JSON de particiones train/val/test
 │   ├── figures/                              # Figuras EDA, curvas ROC, matrices de confusión y Grad-CAM
@@ -43,7 +45,7 @@ pneumonia-xray-gradcam/
 <<<<<<< HEAD
 | **Paso 1** | Elegir tema, seleccionar dataset oficial y definir formalmente $T$, $E$ y $P$ (Mitchell, 1997). | [paso_1.md](./Documentacion/paso_1.md) | Terminado |
 | **Paso 2** | Configurar entorno reproducible (3 semillas), descargar datos y crear particiones sin fuga por paciente. | [paso_2.md](./Documentacion/paso_2.md) | Terminado |
-| **Paso 3** | Implementar Línea Base Clásica (Regresión Logística) y MLP, e iniciar la Tabla Maestra de Experimentos. | [paso_3.md](./Documentacion/paso_3.md) | Aún falta |
+| **Paso 3** | Implementar Línea Base Clásica (Regresión Logística) y MLP, e iniciar la Tabla Maestra de Experimentos. | [paso_3.md](./Documentacion/paso_3.md) | Terminado |
 | **Paso 4** | Diseñar y entrenar una CNN propia desde cero (*from scratch*) con manejo de desbalance de clases. | [paso_4.md](./Documentacion/paso_4.md) | Aún falta |
 | **Paso 5** | Implementar *Image Augmentation* clínico y *Transfer Learning* con `MobileNetV2`, y exportar el mejor modelo. | [paso_5.md](./Documentacion/paso_5.md) | Aún falta |
 | **Paso 6** | Evaluar umbral de decisión clínico, realizar análisis de errores y generar visualizaciones `Grad-CAM`. | [paso_6.md](./Documentacion/paso_6.md) | Aún falta |
