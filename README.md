@@ -36,7 +36,9 @@ pneumonia-xray-gradcam/
 │   ├── figures/                              # Figuras EDA, curvas ROC, matrices de confusión y Grad-CAM
 │   ├── tables/                               # Tabla Maestra de Experimentos (3 semillas: 42, 123, 999)
 │   └── models/                               # Pesos exportados del mejor modelo para despliegue
-└── app/                                      # Aplicación web interactiva para despliegue en línea (Paso 7)
+├── app/                                      # App web (Gradio, Hugging Face Spaces) + modelo + ejemplos (Paso 7)
+├── app_streamlit/                            # App web (Streamlit Community Cloud), reutiliza app/gradcam.py
+└── informe/                                  # Informe en LaTeX (informe.tex, figuras/ e informe.pdf) (Paso 8)
 ```
 
 ---
@@ -51,8 +53,8 @@ pneumonia-xray-gradcam/
 | **Paso 4** | Diseñar y entrenar una CNN propia desde cero (*from scratch*) con manejo de desbalance de clases. | [paso_4.md](./Documentacion/paso_4.md) | Terminado |
 | **Paso 5** | Implementar *Image Augmentation* clínico y *Transfer Learning* con `MobileNetV2`, y exportar el mejor modelo. | [paso_5.md](./Documentacion/paso_5.md) | Terminado |
 | **Paso 6** | Evaluar umbral de decisión clínico, realizar análisis de errores y generar visualizaciones `Grad-CAM`. | [paso_6.md](./Documentacion/paso_6.md) | Terminado |
-| **Paso 7** | Construir y desplegar en línea la aplicación web interactiva (predicción + umbral + `Grad-CAM` en vivo). | [paso_7.md](./Documentacion/paso_7.md) | En curso (app lista en `app/`; falta desplegar) |
-| **Paso 8** | Redactar el reporte tipo artículo corto (máx. 10 págs., APA 7, declaración IA) y armar presentación de 12 min. | [paso_8.md](./Documentacion/paso_8.md) | Aún falta |
+| **Paso 7** | Construir y desplegar en línea la aplicación web interactiva (predicción + umbral + `Grad-CAM` en vivo). | [paso_7.md](./Documentacion/paso_7.md) | En curso (app lista en `app/` y `app_streamlit/`; falta desplegar) |
+| **Paso 8** | Redactar el reporte tipo artículo corto (máx. 10 págs., APA 7, declaración IA) y armar presentación de 12 min. | [paso_8.md](./Documentacion/paso_8.md) | En curso (informe LaTeX en `informe/`; falta presentación) |
 | **Paso 9** | Evaluar y auditar que todo el proyecto cumpla al 100 % la rúbrica de sustentación y los entregables. | [paso_9.md](./Documentacion/paso_9.md) | Aún falta |
 
 ---

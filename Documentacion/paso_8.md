@@ -1,6 +1,6 @@
 # Paso 8: Redacción del Reporte Científico y Material de Exposición
 
-**Estado actual:** Aún falta
+**Estado actual:** En curso (informe en LaTeX redactado en `informe/`; faltan completar autores/URL y la presentación de 12 minutos)
 
 ---
 

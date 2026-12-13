@@ -76,6 +76,7 @@ def predict(image: Image.Image | None, threshold: float):
     lines = [
         f"## Resultado: **{label}**",
         f"Puntuación del modelo para neumonía: **{score:.3f}** (salida sigmoide, *no es una probabilidad calibrada*)",
+        "",
         f"Umbral activo: **{threshold:.2f}**  ->  {score:.3f} {'>=' if score >= threshold else '<'} {threshold:.2f}",
         "",
         "| Criterio de umbral | Umbral | Decisión |",
@@ -132,7 +133,7 @@ def build_demo() -> gr.Blocks:
         gr.Markdown(
             "**Datos:** Kermany, D. S. et al. (2018), *Cell*, 172(5), 1122-1131 · "
             "[Kaggle](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia) · "
-            "DOI 10.17632/rscbjbr9sj.3. **Modelo:** MobileNetV2 (Howard et al., 2017). "
+            "DOI 10.17632/rscbjbr9sj.3. **Modelo:** MobileNetV2 (Sandler et al., 2018). "
             "**Interpretabilidad:** Grad-CAM (Selvaraju et al., 2017).\n\n" + DISCLAIMER
         )
     return demo

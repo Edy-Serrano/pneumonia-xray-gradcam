@@ -1,6 +1,6 @@
 # Paso 7: Desarrollo y Despliegue en Línea de la Aplicación Web
 
-**Estado actual:** En curso (app construida y probada localmente en `app/`; falta desplegar en Hugging Face Spaces)
+**Estado actual:** En curso (app Gradio en `app/` y versión Streamlit en `app_streamlit/` listas y probadas localmente; falta desplegar y pegar el enlace)
 
 ---
 
