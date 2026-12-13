@@ -31,8 +31,8 @@ decisión**. Los tres umbrales predefinidos (0.50, Youden y tamizaje) se calibra
 | `requirements.txt` | Dependencias (CPU) |
 | `smoke_test.py` | Prueba de humo con pesos aleatorios |
 | `make_examples_colab.py` | Celda de Colab que genera `examples/` y empaqueta el modelo |
-| `best_mobilenetv2.pt` | **No está en el repo hasta que lo añadas** (ver abajo) |
-| `examples/` | 4 radiografías de test (1 TN, 1 FP, 1 TP, 1 FN) |
+| `best_mobilenetv2.pt` | Checkpoint entrenado y calibrado (~8.7 MB, incluido en `app/`) |
+| `examples/` | 4 radiografías de test (1 TN, 1 FP, 1 TP, 1 FN, incluidas en `app/examples/`) |
 
 ## Pasos para dejarla funcionando
 
@@ -59,6 +59,5 @@ Se puede apuntar a otra ruta con la variable de entorno `MODEL_PATH`.
 
 ## Estado de verificación
 
-`smoke_test.py` pasa en Python 3.13 (torch 2.15.0, torchvision 0.29.2, gradio 5.50.0) con un
-checkpoint de **pesos aleatorios**, y la interfaz levanta y responde HTTP 200. **Aún no se ha
-probado con el checkpoint real ni desplegado en Spaces.**
+- Probada localmente con el checkpoint real (`best_mobilenetv2.pt`) reproduciendo las puntuaciones del cuaderno en los 4 ejemplos de `examples/`, además de pasar `smoke_test.py`.
+- El despliegue oficial en línea del proyecto corre en **Streamlit Community Cloud** (`app_streamlit/`): https://pneumonia-xray-gradcam-h9x2fvux5sth6uckau5uft.streamlit.app/. Esta carpeta `app/` queda lista como variante equivalente en Gradio / Hugging Face Spaces.

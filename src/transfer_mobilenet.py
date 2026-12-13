@@ -415,6 +415,7 @@ def save_deployment_checkpoint(
     best_epoch: int,
     val_auc: float,
     optimal_threshold: float = 0.5,
+    screening_threshold: Optional[float] = None,
 ) -> None:
     """Exporta un checkpoint portable en CPU (~9 MB) listo para Grad-CAM (Paso 6) y la App Web (Paso 7)."""
     save_path.parent.mkdir(parents=True, exist_ok=True)
@@ -427,6 +428,7 @@ def save_deployment_checkpoint(
         "val_auc": float(val_auc),
         "default_threshold": 0.5,
         "optimal_threshold": float(optimal_threshold),
+        "screening_threshold": float(screening_threshold) if screening_threshold is not None else None,
         "imagenet_mean": IMAGENET_MEAN,
         "imagenet_std": IMAGENET_STD,
         "image_size": 224,

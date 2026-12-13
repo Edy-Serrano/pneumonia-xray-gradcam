@@ -28,5 +28,5 @@ Aplicar técnicas de **aumento de datos (*Image Augmentation*) clínicamente vá
 ---
 
 ## 3. ¿Para qué se debe hacer?
-* Completa la ruta técnica obligatoria de la diapositiva 8 (`MobileNetV2 con transfer learning`, citando a *Howard et al., 2017* y *Shorten & Khoshgoftaar, 2019*).
+* Completa la ruta técnica obligatoria de la diapositiva 8 (`MobileNetV2 con transfer learning`, citando a *Sandler et al., 2018*, *Howard et al., 2017* y *Shorten & Khoshgoftaar, 2019*).
 * Proporciona un modelo preciso y ultraligero (~14 MB) ideal para desplegar gratis en internet sin agotar memoria RAM ni CPU.

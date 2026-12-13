@@ -11,6 +11,7 @@ En Hugging Face Spaces: este archivo es el `app_file` (ver README.md de esta car
 
 from __future__ import annotations
 
+from collections import OrderedDict
 import os
 from pathlib import Path
 
@@ -51,7 +52,20 @@ def _cache_key(image: Image.Image) -> int:
     return hash(image.tobytes()) ^ hash(image.size)
 
 
-_LAST: dict = {"key": None, "result": None}
+_CACHE_MAX = 8
+_CACHE: OrderedDict[int, dict] = OrderedDict()
+
+
+def _get_analysis(image: Image.Image) -> dict:
+    key = _cache_key(image)
+    if key in _CACHE:
+        _CACHE.move_to_end(key)
+        return _CACHE[key]
+    res = analyze(MODEL, image, DEVICE)
+    _CACHE[key] = res
+    if len(_CACHE) > _CACHE_MAX:
+        _CACHE.popitem(last=False)
+    return res
 
 
 def predict(image: Image.Image | None, threshold: float):
@@ -60,12 +74,8 @@ def predict(image: Image.Image | None, threshold: float):
     if image is None:
         return (None, None, "*Sube una radiografía de tórax (.jpeg / .png) o elige un ejemplo.*")
 
-    # Mover el deslizador no recalcula la red: se reutiliza el último análisis de la misma imagen.
-    key = _cache_key(image)
-    if _LAST["key"] != key:
-        _LAST["result"] = analyze(MODEL, image, DEVICE)
-        _LAST["key"] = key
-    res = _LAST["result"]
+    # Mover el deslizador no recalcula la red: se reutiliza el análisis en caché LRU por imagen.
+    res = _get_analysis(image)
 
     score = res["score"]
     label = decide(score, threshold)
@@ -125,7 +135,9 @@ def build_demo() -> gr.Blocks:
                     gradcam_out = gr.Image(label="Grad-CAM (superposición)", height=300)
                 text_out = gr.Markdown()
 
-        preset.change(apply_preset, preset, threshold)
+        preset.change(apply_preset, preset, threshold).then(
+            predict, [image_in, threshold], [original_out, gradcam_out, text_out]
+        )
         run.click(predict, [image_in, threshold], [original_out, gradcam_out, text_out])
         image_in.change(predict, [image_in, threshold], [original_out, gradcam_out, text_out])
         threshold.release(predict, [image_in, threshold], [original_out, gradcam_out, text_out])

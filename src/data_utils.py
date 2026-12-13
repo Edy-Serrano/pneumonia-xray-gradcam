@@ -218,10 +218,10 @@ def build_leak_free_splits(
     final_df = pd.concat([df_dev, df_test], ignore_index=True)
 
     audit_stats = {
-        "raw_total": len(raw_df),
-        "removed_Exact_hash_collisions_with_test": removed_test_collisions,
-        "removed_exact_duplicates_within_dev": removed_dev_duplicates,
-        "final_total": len(final_df),
+        "raw_total_images": len(raw_df),
+        "removed_sha256_collisions_with_test": removed_test_collisions,
+        "removed_sha256_duplicates_within_dev": removed_dev_duplicates,
+        "final_clean_images": len(final_df),
     }
     return final_df, audit_stats
 

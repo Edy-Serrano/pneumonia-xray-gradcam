@@ -1,6 +1,7 @@
 # pneumonia-xray-gradcam
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Edy-Serrano/pneumonia-xray-gradcam/blob/main/notebooks/pneumonia_xray_colab.ipynb)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://pneumonia-xray-gradcam-h9x2fvux5sth6uckau5uft.streamlit.app/)
 
 Detección de neumonía en radiografías de tórax mediante evaluación progresiva de Deep Learning (`MobileNetV2` + `Grad-CAM`) — **CC0D1 Deep Learning en Visión Artificial (UNI)**.
 
@@ -56,7 +57,7 @@ pneumonia-xray-gradcam/
 | **Paso 6** | Evaluar umbral de decisión clínico, realizar análisis de errores y generar visualizaciones `Grad-CAM`. | [paso_6.md](./Documentacion/paso_6.md) | Terminado |
 | **Paso 7** | Construir y desplegar en línea la aplicación web interactiva (predicción + umbral + `Grad-CAM` en vivo). | [paso_7.md](./Documentacion/paso_7.md) | Terminado ([Demo en vivo](https://pneumonia-xray-gradcam-h9x2fvux5sth6uckau5uft.streamlit.app/)) |
 | **Paso 8** | Redactar el reporte tipo artículo corto (máx. 10 págs., APA 7, declaración IA) y armar presentación de 12 min. | [paso_8.md](./Documentacion/paso_8.md) | Terminado ([Informe PDF](./informe/informe.pdf) · [Diapositivas PDF](./presentacion/presentacion.pdf)) |
-| **Paso 9** | Evaluar y auditar que todo el proyecto cumpla al 100 % la rúbrica de sustentación y los entregables. | [paso_9.md](./Documentacion/paso_9.md) | Aún falta |
+| **Paso 9** | Evaluar y auditar que todo el proyecto cumpla al 100 % la rúbrica de sustentación y los entregables. | [paso_9.md](./Documentacion/paso_9.md) | Terminado |
 
 ---
 

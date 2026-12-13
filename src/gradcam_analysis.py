@@ -119,7 +119,11 @@ def compute_gradcam_mobilenet(
     """
     model.eval()
     eval_tf = build_base_eval_transform(image_size=image_size)
-    rgb_resized = pil_image.convert("RGB").resize((image_size, image_size), Image.Resampling.BILINEAR)
+    rgb_resized = (
+        pil_image.convert("L")
+        .resize((image_size, image_size), Image.Resampling.BILINEAR)
+        .convert("RGB")
+    )
     input_tensor = eval_tf(rgb_resized).unsqueeze(0).to(device)
 
     model.zero_grad(set_to_none=True)
