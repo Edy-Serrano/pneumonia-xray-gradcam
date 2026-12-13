@@ -53,7 +53,7 @@ pneumonia-xray-gradcam/
 | **Paso 4** | Diseñar y entrenar una CNN propia desde cero (*from scratch*) con manejo de desbalance de clases. | [paso_4.md](./Documentacion/paso_4.md) | Terminado |
 | **Paso 5** | Implementar *Image Augmentation* clínico y *Transfer Learning* con `MobileNetV2`, y exportar el mejor modelo. | [paso_5.md](./Documentacion/paso_5.md) | Terminado |
 | **Paso 6** | Evaluar umbral de decisión clínico, realizar análisis de errores y generar visualizaciones `Grad-CAM`. | [paso_6.md](./Documentacion/paso_6.md) | Terminado |
-| **Paso 7** | Construir y desplegar en línea la aplicación web interactiva (predicción + umbral + `Grad-CAM` en vivo). | [paso_7.md](./Documentacion/paso_7.md) | En curso (app lista en `app/` y `app_streamlit/`; falta desplegar) |
+| **Paso 7** | Construir y desplegar en línea la aplicación web interactiva (predicción + umbral + `Grad-CAM` en vivo). | [paso_7.md](./Documentacion/paso_7.md) | Terminado ([Demo en vivo](https://pneumonia-xray-gradcam-h9x2fvux5sth6uckau5uft.streamlit.app/)) |
 | **Paso 8** | Redactar el reporte tipo artículo corto (máx. 10 págs., APA 7, declaración IA) y armar presentación de 12 min. | [paso_8.md](./Documentacion/paso_8.md) | En curso (informe LaTeX en `informe/`; falta presentación) |
 | **Paso 9** | Evaluar y auditar que todo el proyecto cumpla al 100 % la rúbrica de sustentación y los entregables. | [paso_9.md](./Documentacion/paso_9.md) | Aún falta |
 
@@ -62,7 +62,7 @@ pneumonia-xray-gradcam/
 ## Entregables Finales Requeridos
 1. **Reporte final** (formato artículo corto, máx. 10 páginas) + **Cuaderno reproducible** (`.ipynb`).
 2. **Link del dataset** público empleado: https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia
-3. **Link de despliegue en línea** funcional de la demostración interactiva: *(pendiente — pegar aquí la URL del Space de Hugging Face)*.
+3. **Link de despliegue en línea** funcional de la demostración interactiva (Streamlit Community Cloud): https://pneumonia-xray-gradcam-h9x2fvux5sth6uckau5uft.streamlit.app/
 
 ---
 
@@ -85,6 +85,13 @@ Tabla completa (test y val, con F1 y exactitud): [`outputs/tables/tabla_maestra_
 
 ## Ejecutar la app localmente
 
+### Versión desplegada (Streamlit)
+```bash
+pip install -r app_streamlit/requirements.txt
+streamlit run app_streamlit/streamlit_app.py
+```
+
+### Versión alternativa (Gradio)
 ```bash
 cd app
 pip install -r requirements.txt

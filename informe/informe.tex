@@ -160,12 +160,12 @@ Se aplic\'o Grad-CAM (Selvaraju et al., 2017) sobre la \'ultima capa convolucion
 \section{Reproducibilidad y despliegue}
 El c\'odigo, el cuaderno ejecutado de inicio a fin en Google Colab, las tablas, figuras, particiones (\cod{splits\_manifest.csv}) y el modelo exportado (\cod{best\_mobilenetv2.pt}, 8.7\,MB) est\'an en \url{https://github.com/Edy-Serrano/pneumonia-xray-gradcam}. Las semillas (42, 123, 999), las particiones y los umbrales est\'an fijados y registrados. El cuaderno descarga el conjunto de datos autom\'aticamente con \cod{kagglehub}.
 
-La aplicaci\'on web (Gradio; Abid et al., 2019) carga el modelo exportado en CPU, permite subir una radiograf\'ia, mover el umbral entre 0.05 y 0.99 (con tres valores predefinidos tomados del punto de control), muestra la puntuaci\'on del modelo (no calibrada) y el mapa Grad-CAM de la clase decidida, e incluye un aviso de uso estrictamente acad\'emico y cuatro ejemplos del conjunto de prueba (TN, FP, TP, FN). Se verific\'o localmente que reproduce las puntuaciones del cuaderno en esos cuatro ejemplos (Figura~\ref{fig:app}). Enlace de la aplicaci\'on desplegada: \pend{URL del Space de Hugging Face pendiente}.
+La aplicaci\'on web (construida en Streamlit y desplegada en Streamlit Community Cloud; se mantiene adem\'as una variante local equivalente en Gradio, Abid et al., 2019) carga el modelo exportado en CPU, permite subir una radiograf\'ia, mover el umbral entre 0.05 y 0.99 (con tres valores predefinidos tomados del punto de control), muestra la puntuaci\'on del modelo (no calibrada) y el mapa Grad-CAM de la clase decidida, e incluye un aviso de uso estrictamente acad\'emico y cuatro ejemplos del conjunto de prueba (TN, FP, TP, FN). Se verific\'o que reproduce las puntuaciones del cuaderno en esos cuatro ejemplos (Figura~\ref{fig:app}). Enlace de la aplicaci\'on desplegada: \url{https://pneumonia-xray-gradcam-h9x2fvux5sth6uckau5uft.streamlit.app/}.
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.86\textwidth]{figuras/app_captura.png}
-\caption{Captura de la aplicaci\'on web ejecutada localmente con el modelo exportado (ejemplo TP del conjunto de prueba, $\tau=0.74$).}\label{fig:app}
+\caption{Captura de la aplicaci\'on web con el modelo exportado (ejemplo TP del conjunto de prueba, $\tau=0.74$).}\label{fig:app}
 \end{figure}
 
 \section{Conclusiones}

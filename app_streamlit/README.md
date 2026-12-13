@@ -1,6 +1,8 @@
 # App web (versión Streamlit)
 
-Misma app que `app/` (MobileNetV2 + Grad-CAM + umbral ajustable) para desplegar gratis en
+**Demo en vivo:** https://pneumonia-xray-gradcam-h9x2fvux5sth6uckau5uft.streamlit.app/
+
+Misma app que `app/` (MobileNetV2 + Grad-CAM + umbral ajustable) desplegada en
 **Streamlit Community Cloud** directamente desde GitHub. Reutiliza `app/gradcam.py` y `app/best_mobilenetv2.pt`.
 
 > Herramienta de uso estrictamente académico (curso CC0D1 - UNI); no constituye diagnóstico médico.
@@ -12,11 +14,7 @@ python app_streamlit/test_streamlit.py        # prueba headless con el modelo re
 streamlit run app_streamlit/streamlit_app.py
 ```
 
-## Desplegar
-1. Entra a https://share.streamlit.io con tu cuenta de GitHub.
-2. "Create app" -> repo `Edy-Serrano/pneumonia-xray-gradcam`, rama `main`,
-   archivo principal `app_streamlit/streamlit_app.py`.
-3. Deploy. Si falla la instalación de `torch`, revisa los logs: es el punto más probable de problemas
-   (límite de memoria/disco del plan gratuito). Pega la URL pública en el README principal y en el informe.
-
-Verificado solo en el entorno de desarrollo (Python 3.13); no se ha probado aún en Streamlit Community Cloud.
+## Despliegue (Streamlit Community Cloud)
+- Repositorio: `Edy-Serrano/pneumonia-xray-gradcam` (rama `main`)
+- Archivo principal: `app_streamlit/streamlit_app.py`
+- URL pública: https://pneumonia-xray-gradcam-h9x2fvux5sth6uckau5uft.streamlit.app/
