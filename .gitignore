@@ -27,3 +27,15 @@ outputs/models/tmp_*
 Thumbs.db
 .vscode/
 .idea/
+
+# Temporales de compilación LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.nav
+*.snm
+*.vrb
+*.fls
+*.fdb_latexmk
+*.synctex.gz

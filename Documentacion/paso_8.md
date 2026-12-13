@@ -1,6 +1,6 @@
 # Paso 8: Redacción del Reporte Científico y Material de Exposición
 
-**Estado actual:** En curso (informe en LaTeX redactado en `informe/`; faltan completar autores/URL y la presentación de 12 minutos)
+**Estado actual:** Terminado — Informe final compilado en [`informe/informe.pdf`](../informe/informe.pdf) (8 páginas, APA 7 y Declaración de IA), presentación de 12 min en [`presentacion/presentacion.pdf`](../presentacion/presentacion.pdf) y guion en [`presentacion/guion_exposicion_12min.md`](../presentacion/guion_exposicion_12min.md)
 
 ---
 

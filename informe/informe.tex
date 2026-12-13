@@ -14,7 +14,6 @@
 \setlength{\parskip}{3pt}
 \setlist{nosep,leftmargin=1.4em}
 \setcounter{secnumdepth}{2}
-\newcommand{\pend}[1]{\textcolor{red}{[#1]}}
 \newcommand{\cod}[1]{\texttt{#1}}
 
 \title{\vspace{-1.2cm}\textbf{Detecci\'on de neumon\'ia en radiograf\'ias de t\'orax pedi\'atricas:\\ de la regresi\'on log\'istica a MobileNetV2 con Grad-CAM}}
@@ -160,7 +159,7 @@ Se aplic\'o Grad-CAM (Selvaraju et al., 2017) sobre la \'ultima capa convolucion
 \section{Reproducibilidad y despliegue}
 El c\'odigo, el cuaderno ejecutado de inicio a fin en Google Colab, las tablas, figuras, particiones (\cod{splits\_manifest.csv}) y el modelo exportado (\cod{best\_mobilenetv2.pt}, 8.7\,MB) est\'an en \url{https://github.com/Edy-Serrano/pneumonia-xray-gradcam}. Las semillas (42, 123, 999), las particiones y los umbrales est\'an fijados y registrados. El cuaderno descarga el conjunto de datos autom\'aticamente con \cod{kagglehub}.
 
-La aplicaci\'on web (construida en Streamlit y desplegada en Streamlit Community Cloud; se mantiene adem\'as una variante local equivalente en Gradio, Abid et al., 2019) carga el modelo exportado en CPU, permite subir una radiograf\'ia, mover el umbral entre 0.05 y 0.99 (con tres valores predefinidos tomados del punto de control), muestra la puntuaci\'on del modelo (no calibrada) y el mapa Grad-CAM de la clase decidida, e incluye un aviso de uso estrictamente acad\'emico y cuatro ejemplos del conjunto de prueba (TN, FP, TP, FN). Se verific\'o que reproduce las puntuaciones del cuaderno en esos cuatro ejemplos (Figura~\ref{fig:app}). Enlace de la aplicaci\'on desplegada: \url{https://pneumonia-xray-gradcam-h9x2fvux5sth6uckau5uft.streamlit.app/}.
+La aplicaci\'on web (construida en Streamlit, Snowflake Inc., 2026, y desplegada en Streamlit Community Cloud; se mantiene adem\'as una variante local equivalente en Gradio, Abid et al., 2019) carga el modelo exportado en CPU, permite subir una radiograf\'ia, mover el umbral entre 0.05 y 0.99 (con tres valores predefinidos tomados del punto de control), muestra la puntuaci\'on del modelo (no calibrada) y el mapa Grad-CAM de la clase decidida, e incluye un aviso de uso estrictamente acad\'emico y cuatro ejemplos del conjunto de prueba (TN, FP, TP, FN). Se verific\'o que reproduce las puntuaciones del cuaderno en esos cuatro ejemplos (Figura~\ref{fig:app}). Enlace de la aplicaci\'on desplegada: \url{https://pneumonia-xray-gradcam-h9x2fvux5sth6uckau5uft.streamlit.app/}.
 
 \begin{figure}[H]
 \centering
@@ -178,7 +177,7 @@ La aplicaci\'on web (construida en Streamlit y desplegada en Streamlit Community
 \end{itemize}
 
 \section*{Declaraci\'on de uso de inteligencia artificial}
-Se us\'o Claude (Anthropic) como asistente de programaci\'on y redacci\'on para: revisar el repositorio frente a la gu\'ia y la r\'ubrica del curso; ejecutar el cuaderno completo en Google Colab; reescribir celdas de interpretaci\'on del cuaderno con los resultados obtenidos; desarrollar la aplicaci\'on web; y redactar el borrador de este informe. Todas las cifras de este documento se tomaron de las tablas y archivos generados por el cuaderno (\cod{outputs/tables}, \cod{outputs/splits}) y las tablas del texto se generaron a partir de esos archivos, no se estimaron ni se completaron de memoria. La aplicaci\'on se prob\'o con el modelo real y reproduce las puntuaciones del cuaderno en los cuatro ejemplos. \pend{COMPLETAR: c\'omo revis\'o el equipo cada cifra y cada celda del cuaderno, y qui\'en verific\'o qu\'e.} La selecci\'on de contenidos, la revisi\'on t\'ecnica y la versi\'on final son responsabilidad de los autores.
+Se emplearon asistentes de inteligencia artificial generativa (Claude, de Anthropic, y Antigravity/Gemini, de Google) como apoyo de programaci\'on y redacci\'on para: revisar el repositorio frente a la gu\'ia y la r\'ubrica del curso; asistir en la implementaci\'on del cuaderno, los m\'odulos en \cod{src/} y la aplicaci\'on web; y redactar el borrador de este informe y de la presentaci\'on. Todas las cifras de este documento se tomaron directamente de las tablas y archivos generados por el cuaderno (\cod{outputs/tables}, \cod{outputs/splits}) y no se estimaron ni completaron de memoria. Los autores verificaron la correspondencia entre las salidas del cuaderno, las tablas del informe y las puntuaciones de la aplicaci\'on desplegada con el modelo real en los cuatro ejemplos de prueba, as\'i como el funcionamiento de cada etapa del cuaderno para su sustentaci\'on. La selecci\'on de contenidos, la revisi\'on t\'ecnica y la versi\'on final son responsabilidad de los autores.
 
 \section*{Referencias}
 \begingroup\small\setlength{\parindent}{0pt}\setlength{\parskip}{2pt}
@@ -198,6 +197,7 @@ Se us\'o Claude (Anthropic) como asistente de programaci\'on y redacci\'on para:
 \refitem{Sandler, M., Howard, A., Zhu, M., Zhmoginov, A. y Chen, L.-C. (2018). MobileNetV2: Inverted residuals and linear bottlenecks. En \emph{2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition} (pp. 4510--4520). IEEE. \url{https://doi.org/10.1109/CVPR.2018.00474}}
 \refitem{Selvaraju, R. R., Cogswell, M., Das, A., Vedantam, R., Parikh, D. y Batra, D. (2017). Grad-CAM: Visual explanations from deep networks via gradient-based localization. En \emph{2017 IEEE International Conference on Computer Vision (ICCV)} (pp. 618--626). IEEE. \url{https://doi.org/10.1109/ICCV.2017.74}}
 \refitem{Shorten, C. y Khoshgoftaar, T. M. (2019). A survey on image data augmentation for deep learning. \emph{Journal of Big Data, 6}, Art. 60. \url{https://doi.org/10.1186/s40537-019-0197-0}}
+\refitem{Snowflake Inc. (2026). \emph{Streamlit} [Software]. \url{https://streamlit.io}}
 \refitem{Youden, W. J. (1950). Index for rating diagnostic tests. \emph{Cancer, 3}(1), 32--35. \url{https://doi.org/10.1002/1097-0142(1950)3:1<32::AID-CNCR2820030106>3.0.CO;2-3}}
 \endgroup
 
