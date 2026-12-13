@@ -1,6 +1,6 @@
 # Paso 7: Desarrollo y Despliegue en Línea de la Aplicación Web
 
-**Estado actual:** Aún falta
+**Estado actual:** En curso (app construida y probada localmente en `app/`; falta desplegar en Hugging Face Spaces)
 
 ---
 

@@ -1,0 +1,4 @@
+Criterio (elegido solo en Val),Umbral τ,Val Sens.,Val Esp.,Test Sensibilidad,Test Especificidad,Test F1,Test FN (omitidos),Test FP (falsas alarmas)
+Por defecto (τ = 0.50),0.5,0.9982,0.9641,0.9974,0.594,0.8902,1,95
+Óptimo Youden en Val (τ = 0.740),0.74,0.9926,0.9846,0.9949,0.6624,0.9055,2,79
+Tamizaje Clínico Sens≥0.96 en Val (τ = 0.940),0.94,0.9797,0.9949,0.9923,0.7265,0.9203,3,64

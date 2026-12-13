@@ -1,0 +1,11 @@
+# Dependencias de la app (Hugging Face Spaces instala esto automaticamente).
+# Version probada en sandbox con Python 3.13: torch 2.15.0, torchvision 0.29.2, gradio 5.50.0,
+# numpy 2.5.5, pillow 11.3.0, matplotlib 3.11.2. Se dejan rangos minimos para que Spaces
+# pueda resolver wheels compatibles con su version de Python.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+torchvision>=0.17
+gradio==5.50.0
+numpy
+pillow
+matplotlib

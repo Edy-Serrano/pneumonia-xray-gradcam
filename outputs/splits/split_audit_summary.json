@@ -1,0 +1,40 @@
+{
+  "audit": {
+    "raw_total_images": 5856,
+    "removed_sha256_collisions_with_test": 0,
+    "removed_sha256_duplicates_within_dev": 26,
+    "final_clean_images": 5830
+  },
+  "splits": [
+    {
+      "Partición": "train",
+      "Imágenes": 4468,
+      "Pacientes únicos": 2453,
+      "NORMAL (0)": 1153,
+      "PNEUMONIA (1)": 3315,
+      "% Neumonía": 74.19,
+      "Bacteriana": 2158,
+      "Viral": 1157
+    },
+    {
+      "Partición": "val",
+      "Imágenes": 738,
+      "Pacientes únicos": 408,
+      "NORMAL (0)": 195,
+      "PNEUMONIA (1)": 543,
+      "% Neumonía": 73.58,
+      "Bacteriana": 362,
+      "Viral": 181
+    },
+    {
+      "Partición": "test",
+      "Imágenes": 624,
+      "Pacientes únicos": 427,
+      "NORMAL (0)": 234,
+      "PNEUMONIA (1)": 390,
+      "% Neumonía": 62.5,
+      "Bacteriana": 242,
+      "Viral": 148
+    }
+  ]
+}
